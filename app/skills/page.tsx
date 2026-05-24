@@ -12,6 +12,7 @@ const SkillsPage: FC = () => {
 
   return (
     <section>
+      
       <div className="card">
         <div className="kicker">Skills</div>
         <h2 className="card-title">What I work with</h2>
